@@ -1,0 +1,2 @@
+# Genealog
+Soukromý genealogický software
